@@ -1,0 +1,9 @@
+{
+  "sessionKey": "REPLACE_ME - copy from browser DevTools: Application > Cookies > https://claude.ai > sessionKey > Value",
+  "organizationId": "REPLACE_ME - UUID returned by https://claude.ai/api/organizations (the first org's uuid field)",
+  "organizationName": null,
+  "port": null,
+  "baud": 115200,
+  "codexEnabled": false,
+  "pollIntervalS": 300
+}
