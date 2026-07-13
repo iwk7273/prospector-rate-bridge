@@ -197,7 +197,7 @@ prospector-rate-bridge/
 ```
 
 The scanner side lives in
-`firmware/prospector-zmk-module/boards/shields/prospector_meteorite/src/host_rate_rx.{c,h}`.
+`firmware/Prospector/prospector-zmk-module/boards/shields/prospector_meteorite/src/host_rate_rx.{c,h}`.
 
 ## Building the .exe / .app
 
